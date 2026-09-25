@@ -1,0 +1,8 @@
+{
+  "name": "audiolibro-azure-proxy",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@netlify/functions": "^2.8.2"
+  }
+}
