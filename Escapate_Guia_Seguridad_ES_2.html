@@ -88,7 +88,19 @@ strong{font-weight:700}
 .tile .n{position:absolute;left:8px;top:6px;font-size:11px;font-weight:800;color:var(--teal)}
 
 /* Señales de tránsito */
-.signs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.signs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.disc.min{border-color:var(--blue);color:var(--blue)}
+.cats{display:flex;border-radius:12px;overflow:hidden;margin:4px 0 6px}
+.cats span{flex:1;text-align:center;font-weight:800;font-size:16px;padding:8px 0;color:#fff}
+.cats .ca{background:#b35f00}.cats .cb{background:var(--orange)}.cats .cc{background:var(--yellow);color:var(--navy)}.cats .cd{background:var(--teal)}.cats .ce{background:#8a97a5}
+.cats-l{display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.h4{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--navy);margin:16px 0 8px;display:flex;align-items:center;gap:6px}
+.h4 .ic{width:20px;height:20px;color:var(--teal)}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:4px 0 6px}
+.day{background:var(--navy);color:#fff;border-radius:12px;padding:8px 2px;text-align:center}
+.day b{display:block;font-size:12px;font-weight:700;color:var(--yellow);text-transform:uppercase;letter-spacing:.04em}
+.day span{font-size:17px;font-weight:800}
+.note{font-size:12.5px;color:var(--soft);margin-top:6px}
 .sign{background:var(--sand);border-radius:14px;padding:12px 6px;text-align:center}
 .disc{width:74px;height:74px;margin:0 auto 6px;border-radius:50%;border:8px solid var(--sign);background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#111;line-height:1}
 .disc b{font-size:24px;font-weight:800}
@@ -219,6 +231,7 @@ footer small a{color:#fff;font-weight:500}
   .wa-pill{padding:0 10px}
   .hero::before{background:linear-gradient(180deg,rgba(255,255,255,.95) 0%,rgba(255,255,255,.9) 70%,rgba(255,255,255,.8) 100%)}
   .nav-grid{grid-template-columns:1fr 1fr}
+  .signs{grid-template-columns:repeat(2,1fr)}
   .cover,.zone-row,.pocket-body{grid-template-columns:1fr}
   .eco{flex-direction:column;text-align:center}
   .atbl{font-size:12.5px}
@@ -327,6 +340,7 @@ footer small a{color:#fff;font-weight:500}
   <nav class="nav-grid" aria-label="Topics">
    <button class="nav-btn" onclick="go('1')"><svg class="ic"><use href="#i-car"/></svg>Before Your Adventure</button>
    <button class="nav-btn" onclick="go('2')"><svg class="ic"><use href="#i-road"/></svg>Road Tips</button>
+   <button class="nav-btn" onclick="go('12')"><svg class="ic"><use href="#i-badge"/></svg>Traffic Laws</button>
    <button class="nav-btn" onclick="go('3')"><svg class="ic"><use href="#i-siren"/></svg>Collisions / Emergencies</button>
    <button class="nav-btn" onclick="go('4')"><svg class="ic"><use href="#i-phone"/></svg>Emergency Numbers</button>
    <button class="nav-btn" onclick="go('5')"><svg class="ic"><use href="#i-shield"/></svg>Car Insurance</button>
@@ -375,12 +389,14 @@ footer small a{color:#fff;font-weight:500}
   </div>
   <div class="dvd"></div>
   <div class="sec-body" id="b2">
-   <div class="signs" role="img" aria-label="Speed limit 100 km/h on highways and 40 km/h in urban areas; alcohol limit 0.5 g/L">
-    <div class="sign"><div class="disc"><b>100</b><small>km/h</small></div><p>Max. speed on highways</p></div>
-    <div class="sign"><div class="disc"><b>40</b><small>km/h</small></div><p>Max. speed in urban areas</p></div>
+   <div class="signs" role="img" aria-label="Speed limits without a sign: 25 km/h at schools and health centers, 50 km/h in dense urban areas, 60 km/h on other roads; alcohol limit 0.5 g/L">
+    <div class="sign"><div class="disc"><b>25</b><small>km/h</small></div><p>Schools and health centers</p></div>
+    <div class="sign"><div class="disc"><b>50</b><small>km/h</small></div><p>Dense urban area, no sign</p></div>
+    <div class="sign"><div class="disc"><b>60</b><small>km/h</small></div><p>Other roads, no sign</p></div>
     <div class="sign"><div class="disc alc"><b>0.5</b><small>g/L</small></div><p>Alcohol limit. Penalties are severe.</p></div>
    </div>
    <div class="tiles">
+    <div class="tile warn"><div class="tile-ico"><svg class="ic"><use href="#i-alert"/></svg></div><div><b>The sign rules</b><p>If the road shows a different limit, follow the sign. On highways the minimum speed is 50 km/h and the maximum is shown by the signs.</p></div></div>
     <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-belt"/></svg></div><div><b>Seat belt</b><p>Seat belts are mandatory for all occupants.</p></div></div>
     <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-nophone"/></svg></div><div><b>Phone</b><p>Using your phone while driving is prohibited. Use hands-free or stop the vehicle.</p></div></div>
     <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-pothole"/></svg></div><div><b>Secondary roads</b><p>Potholes, narrow bridges, sharp curves. Drive slowly.</p></div></div>
@@ -391,10 +407,58 @@ footer small a{color:#fff;font-weight:500}
   </div>
 </section>
 
+<section class="sec" id="s12">
+  <div class="sec-hdr" onclick="tog('12')">
+    <div class="sec-ico"><svg class="ic"><use href="#i-badge"/></svg></div>
+    <div class="sec-title"><span class="sec-num">Topic 3</span>Traffic Laws — Quick Guide</div>
+    <span class="chev" id="c12"><svg class="ic"><use href="#i-down"/></svg></span>
+  </div>
+  <div class="dvd"></div>
+  <div class="sec-body" id="b12">
+   <div class="abox abox-n"><svg class="ic"><use href="#i-file"/></svg><div><strong>Traffic Law No. 9078.</strong> Fines range from category A, the most serious, to E, the least serious. Category A offenses add 6 points to the license and category B offenses add 4 points.</div></div>
+   <div class="cats" role="img" aria-label="Fine categories from A, the most serious, to E, the least serious"><span class="ca">A</span><span class="cb">B</span><span class="cc">C</span><span class="cd">D</span><span class="ce">E</span></div>
+   <div class="cats-l"><span>Most serious</span><span>Least serious</span></div>
+   <div class="tiles">
+    <div class="tile warn"><div class="tile-ico"><svg class="ic"><use href="#i-glass"/></svg></div><div><b>Category A: alcohol</b><p>Driving over the alcohol limit.</p></div></div>
+    <div class="tile warn"><div class="tile-ico"><svg class="ic"><use href="#i-flash"/></svg></div><div><b>Category A: over 120 km/h</b><p>On any public road. Reckless stunts with the vehicle are also category A.</p></div></div>
+   </div>
+
+   <div class="h4"><svg class="ic"><use href="#i-clip"/></svg>Documents and equipment</div>
+   <div class="tiles">
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-passport"/></svg></div><div><b>License and passport</b><p>Your valid license and your passport with the entry stamp.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-file"/></svg></div><div><b>Marchamo and inspection</b><p>The car must have its marchamo (annual road permit) and technical inspection (RTV) up to date.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-triangle"/></svg></div><div><b>Triangles, vest and extinguisher</b><p>Required by law. See how to place them in Collisions / Emergencies.</p></div></div>
+   </div>
+
+   <div class="h4"><svg class="ic"><use href="#i-plane"/></svg>For tourists</div>
+   <div class="tiles">
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-passport"/></svg></div><div><b>Foreign license</b><p>You can drive with your valid license for the stay that Immigration stamped in your passport, up to 180 days.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-coin"/></svg></div><div><b>Tolls</b><p>Pay in cash in colones or with Quick Pass. Some booths on Route 27 accept dollars and give change in colones.</p></div></div>
+   </div>
+   <div class="tri" style="margin-top:10px">
+    <div class="tri-t">San José driving restriction</div>
+    <p class="tri-note" style="margin:0 0 6px">Downtown San José, Monday to Friday, 6 a.m. to 7 p.m. Each day, plates ending in these digits may not drive:</p>
+    <div class="days"><div class="day"><b>Mon</b><span>1 · 2</span></div><div class="day"><b>Tue</b><span>3 · 4</span></div><div class="day"><b>Wed</b><span>5 · 6</span></div><div class="day"><b>Thu</b><span>7 · 8</span></div><div class="day"><b>Fri</b><span>9 · 0</span></div></div>
+    <p class="note">It is suspended during some vacations and holidays. Questions? Message us on WhatsApp at <a href="https://wa.me/50687937272">+506 8793-7272</a>.</p>
+   </div>
+
+   <div class="h4"><svg class="ic"><use href="#i-alert"/></svg>Reasons police can remove your plates</div>
+   <div class="zone-col zc"><ul class="zlist">
+    <li><svg class="ic"><use href="#i-parking"/></svg>Parking on a yellow line</li>
+    <li><svg class="ic"><use href="#i-passport"/></svg>Driving without a license or with a suspended license</li>
+    <li><svg class="ic"><use href="#i-passport"/></svg>Driving on a foreign license after your permitted stay</li>
+    <li><svg class="ic"><use href="#i-flash"/></svg>Driving over 120 km/h</li>
+    <li><svg class="ic"><use href="#i-file"/></svg>Driving without the marchamo</li>
+    <li><svg class="ic"><use href="#i-moon"/></svg>Driving without lights at night</li>
+    <li><svg class="ic"><use href="#i-volume"/></svg>Excessive noise</li>
+   </ul></div>
+  </div>
+</section>
+
 <section class="sec alrt" id="s3">
   <div class="sec-hdr" onclick="tog('3')">
     <div class="sec-ico"><svg class="ic"><use href="#i-siren"/></svg></div>
-    <div class="sec-title"><span class="sec-num">Topic 3</span>Collisions / Emergencies</div>
+    <div class="sec-title"><span class="sec-num">Topic 4</span>Collisions / Emergencies</div>
     <span class="chev" id="c3"><svg class="ic"><use href="#i-down"/></svg></span>
   </div>
   <div class="dvd"></div>
@@ -451,7 +515,7 @@ footer small a{color:#fff;font-weight:500}
 <section class="sec alrt" id="s4">
   <div class="sec-hdr" onclick="tog('4')">
     <div class="sec-ico"><svg class="ic"><use href="#i-phone"/></svg></div>
-    <div class="sec-title"><span class="sec-num">Topic 4</span>Emergency Numbers</div>
+    <div class="sec-title"><span class="sec-num">Topic 5</span>Emergency Numbers</div>
     <span class="chev" id="c4"><svg class="ic"><use href="#i-down"/></svg></span>
   </div>
   <div class="dvd"></div>
@@ -472,7 +536,7 @@ footer small a{color:#fff;font-weight:500}
 <section class="sec" id="s5">
   <div class="sec-hdr" onclick="tog('5')">
     <div class="sec-ico"><svg class="ic"><use href="#i-shield"/></svg></div>
-    <div class="sec-title"><span class="sec-num">Topic 5</span>Car Insurance</div>
+    <div class="sec-title"><span class="sec-num">Topic 6</span>Car Insurance</div>
     <span class="chev" id="c5"><svg class="ic"><use href="#i-down"/></svg></span>
   </div>
   <div class="dvd"></div>
@@ -492,7 +556,7 @@ footer small a{color:#fff;font-weight:500}
 <section class="sec" id="s6">
   <div class="sec-hdr" onclick="tog('6')">
     <div class="sec-ico"><svg class="ic"><use href="#i-wrench"/></svg></div>
-    <div class="sec-title"><span class="sec-num">Topic 6</span>Roadside Assistance — Minor Cases</div>
+    <div class="sec-title"><span class="sec-num">Topic 7</span>Roadside Assistance — Minor Cases</div>
     <span class="chev" id="c6"><svg class="ic"><use href="#i-down"/></svg></span>
   </div>
   <div class="dvd"></div>
@@ -517,7 +581,7 @@ footer small a{color:#fff;font-weight:500}
 <section class="sec" id="s7">
   <div class="sec-hdr" onclick="tog('7')">
     <div class="sec-ico"><svg class="ic"><use href="#i-lock"/></svg></div>
-    <div class="sec-title"><span class="sec-num">Topic 7</span>Personal Safety and Belongings</div>
+    <div class="sec-title"><span class="sec-num">Topic 8</span>Personal Safety and Belongings</div>
     <span class="chev" id="c7"><svg class="ic"><use href="#i-down"/></svg></span>
   </div>
   <div class="dvd"></div>
@@ -535,7 +599,7 @@ footer small a{color:#fff;font-weight:500}
 <section class="sec calm" id="s8">
   <div class="sec-hdr" onclick="tog('8')">
     <div class="sec-ico"><svg class="ic"><use href="#i-map"/></svg></div>
-    <div class="sec-title"><span class="sec-num">Topic 8</span>Recommended Zones and Areas of Greater Caution</div>
+    <div class="sec-title"><span class="sec-num">Topic 9</span>Recommended Zones and Areas of Greater Caution</div>
     <span class="chev" id="c8"><svg class="ic"><use href="#i-down"/></svg></span>
   </div>
   <div class="dvd"></div>
@@ -568,7 +632,7 @@ footer small a{color:#fff;font-weight:500}
 <section class="sec calm" id="s9">
   <div class="sec-hdr" onclick="tog('9')">
     <div class="sec-ico"><svg class="ic"><use href="#i-sun"/></svg></div>
-    <div class="sec-title"><span class="sec-num">Topic 9</span>General Recommendations</div>
+    <div class="sec-title"><span class="sec-num">Topic 10</span>General Recommendations</div>
     <span class="chev" id="c9"><svg class="ic"><use href="#i-down"/></svg></span>
   </div>
   <div class="dvd"></div>
@@ -586,7 +650,7 @@ footer small a{color:#fff;font-weight:500}
 <section class="sec calm" id="s10">
   <div class="sec-hdr" onclick="tog('10')">
     <div class="sec-ico"><svg class="ic"><use href="#i-leaf"/></svg></div>
-    <div class="sec-title"><span class="sec-num">Topic 10</span>Environment — Respect for Nature</div>
+    <div class="sec-title"><span class="sec-num">Topic 11</span>Environment — Respect for Nature</div>
     <span class="chev" id="c10"><svg class="ic"><use href="#i-down"/></svg></span>
   </div>
   <div class="dvd"></div>
@@ -615,7 +679,7 @@ footer small a{color:#fff;font-weight:500}
 <section class="sec" id="s11">
   <div class="sec-hdr" onclick="tog('11')">
     <div class="sec-ico"><svg class="ic"><use href="#i-link"/></svg></div>
-    <div class="sec-title"><span class="sec-num">Topic 11</span>Useful Links</div>
+    <div class="sec-title"><span class="sec-num">Topic 12</span>Useful Links</div>
     <span class="chev" id="c11"><svg class="ic"><use href="#i-down"/></svg></span>
   </div>
   <div class="dvd"></div>
