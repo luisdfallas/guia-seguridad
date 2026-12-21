@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Guía de Seguridad – Escápate Rent a Car</title>
+<meta name="description" content="Guía de seguridad para turistas de Escápate Rent a Car: antes de salir, manejo, emergencias, seguro, auxilio vial, zonas y naturaleza en Costa Rica.">
+<meta name="theme-color" content="#0D1B2A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0D1B2A;--blue:#163E63;--teal:#0FA3B1;--orange:#FF8A00;--yellow:#FFC857;
+  --ink:#0D1B2A;--soft:#4a5a6b;--line:#dfe6ec;--sand:#f3f7f9;--white:#fff;
+  --teal-l:#e3f6f8;--orange-l:#fff2e2;--yellow-l:#fff7e3;--blue-l:#e6eef6;--navy-l:#e8ecf1;
+  --sign:#d62828;--wa:#25D366;--rad:16px;
+}
+html{scroll-behavior:smooth}
+body{font:15px/1.6 Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--sand);max-width:900px;margin:0 auto;overflow-x:clip}
+a{color:var(--blue);font-weight:600}
+strong{font-weight:700}
+.ic{width:22px;height:22px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+/* Encabezado: el logo siempre sobre fondo blanco */
+.topbar{background:var(--white);padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:4px solid var(--teal)}
+.brand-logo{height:52px;width:auto;display:block}
+.top-r{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.pill{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;font:700 13px Montserrat,sans-serif;text-decoration:none;white-space:nowrap}
+.pill .ic{width:18px;height:18px}
+.lang-link{border:2px solid var(--navy);color:var(--navy);background:#fff}
+.wa-pill{background:var(--wa);color:#fff}
+
+/* Portada con el Volcán Arenal */
+.hero{position:relative;color:var(--navy);background:#fff url(img/bg-arenal.jpg) 62% 40%/cover no-repeat;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.96) 0%,rgba(255,255,255,.9) 52%,rgba(255,255,255,.35) 100%)}
+.hero-in{position:relative;padding:24px 18px 20px}
+.kicker{display:inline-flex;align-items:center;gap:6px;background:var(--navy);color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.kicker .ic{width:16px;height:16px;color:var(--yellow)}
+.hero h1{font-weight:800;font-size:clamp(26px,6.5vw,40px);line-height:1.08;margin:12px 0 8px;text-transform:uppercase;letter-spacing:-.01em}
+.bar{width:64px;height:5px;border-radius:3px;background:var(--orange);margin:0 0 10px}
+.lema{font-weight:800;text-transform:uppercase;font-size:14px;line-height:1.35;color:var(--navy)}
+.lema span{color:var(--teal)}
+.slogan{font-size:14px;font-weight:600;color:var(--blue);margin-top:4px}
+.hero-sub{font-size:14px;color:var(--soft);margin-top:12px;font-weight:500}
+.nav-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:12px}
+.nav-btn{display:flex;align-items:center;gap:8px;min-height:46px;padding:6px 12px;border-radius:12px;border:2px solid var(--navy);background:rgba(255,255,255,.92);color:var(--navy);font:700 13px/1.2 Montserrat,sans-serif;text-align:left;cursor:pointer}
+.nav-btn .ic{width:20px;height:20px;color:var(--teal)}
+.nav-btn:hover,.nav-btn:focus-visible{background:var(--navy);color:#fff}
+.nav-btn:hover .ic,.nav-btn:focus-visible .ic{color:var(--yellow)}
+
+/* Resumen rápido */
+.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:14px 14px 0}
+.qc{background:var(--navy);color:#fff;border-radius:var(--rad);padding:12px 10px;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:4px}
+.qc .ic{width:26px;height:26px;color:var(--yellow)}
+.qc b{font-size:20px;font-weight:800;line-height:1.1}
+.qc small{font-size:11.5px;font-weight:600;opacity:.85;line-height:1.25}
+.qc.q2 .ic{color:var(--teal)} .qc.q2 b{font-size:15px}
+.qc.q3{background:var(--wa)} .qc.q3 .ic{color:#fff} .qc.q3 b{font-size:14px}
+
+/* Secciones */
+.content{padding:14px 14px 8px}
+.sec{background:#fff;border-radius:var(--rad);border:1px solid var(--line);margin-bottom:10px;overflow:hidden;scroll-margin-top:10px}
+.sec-hdr{padding:12px 14px;display:flex;align-items:center;gap:12px;cursor:pointer;user-select:none;min-height:60px}
+.sec-hdr:hover{background:#fafcfd}
+.sec-ico{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;background:var(--navy);color:var(--yellow)}
+.sec-ico .ic{width:24px;height:24px}
+.sec-num{font-size:11px;font-weight:700;color:var(--teal);letter-spacing:.06em;text-transform:uppercase;display:block;line-height:1.2}
+.sec-title{font-weight:800;font-size:16px;line-height:1.25;flex:1;color:var(--navy)}
+.chev{color:var(--soft);flex-shrink:0;transition:transform .2s;transform:rotate(-90deg);display:flex}
+.chev .ic{width:20px;height:20px}
+.dvd{height:1px;background:var(--line)}
+.sec-body{padding:14px;display:none}
+.alrt .sec-ico{background:var(--orange);color:#fff}
+.calm .sec-ico{background:var(--teal);color:#fff}
+
+/* Mosaico de consejos con íconos */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.tile{display:flex;gap:12px;align-items:flex-start;background:var(--sand);border-radius:14px;padding:12px}
+.tile-ico{width:40px;height:40px;border-radius:50%;background:#fff;border:2px solid var(--teal);color:var(--blue);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.tile-ico .ic{width:20px;height:20px}
+.tile b{display:block;color:var(--navy);font-weight:800;font-size:14px;line-height:1.3;margin-bottom:2px}
+.tile p{font-size:14px;color:var(--ink)}
+.tile.warn{background:var(--orange-l)} .tile.warn .tile-ico{border-color:var(--orange);color:var(--orange)}
+.tile.step{position:relative}
+.tile .n{position:absolute;left:8px;top:6px;font-size:11px;font-weight:800;color:var(--teal)}
+
+/* Señales de tránsito */
+.signs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.sign{background:var(--sand);border-radius:14px;padding:12px 6px;text-align:center}
+.disc{width:74px;height:74px;margin:0 auto 6px;border-radius:50%;border:8px solid var(--sign);background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#111;line-height:1}
+.disc b{font-size:24px;font-weight:800}
+.disc small{font-size:9px;font-weight:700}
+.disc.alc{border-color:var(--navy);color:var(--navy)}
+.disc.alc b{font-size:20px}
+.sign p{font-size:12.5px;font-weight:700;color:var(--navy);line-height:1.3}
+
+/* Cajas de aviso */
+.abox{display:flex;gap:12px;align-items:flex-start;border-radius:14px;padding:12px 14px;margin-bottom:12px;font-size:14px;border-left:6px solid}
+.abox .ic{width:26px;height:26px;margin-top:1px}
+.abox-o{background:var(--orange-l);border-color:var(--orange)} .abox-o .ic{color:var(--orange)}
+.abox-n{background:var(--navy);border-color:var(--yellow);color:#fff} .abox-n .ic{color:var(--yellow)} .abox-n a{color:var(--yellow)}
+.abox-t{background:var(--teal-l);border-color:var(--teal)} .abox-t .ic{color:var(--teal)}
+.abox-b{background:var(--blue-l);border-color:var(--blue)} .abox-b .ic{color:var(--blue)}
+
+/* Diagrama de triángulos */
+.tri{background:var(--sand);border-radius:14px;padding:12px;margin-bottom:12px}
+.tri-t{font-size:13px;font-weight:800;color:var(--navy);margin-bottom:6px;text-transform:uppercase;letter-spacing:.04em}
+.tri svg{width:100%;height:auto;display:block}
+.tri-note{font-size:12.5px;color:var(--soft);margin-top:4px}
+
+/* Pasos numerados */
+.steps{list-style:none;counter-reset:st;position:relative}
+.steps li{counter-increment:st;position:relative;padding:0 0 14px 52px;font-size:14px;min-height:40px}
+.steps li::before{content:counter(st);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center}
+.steps li::after{content:"";position:absolute;left:18px;top:40px;bottom:2px;width:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps a{color:var(--blue)}
+
+/* Números de emergencia */
+.egrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.ecard{border-radius:14px;padding:14px 10px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px;background:var(--navy-l);color:var(--navy);text-decoration:none}
+.eico{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#fff;color:var(--blue)}
+.eico .ic{width:24px;height:24px}
+.enum{font-size:22px;font-weight:800;line-height:1.15;letter-spacing:.01em}
+.enum.sm{font-size:16px}
+.elbl{font-size:12.5px;font-weight:600;color:var(--soft)}
+.ecard.er{background:var(--navy);color:#fff} .ecard.er .eico{background:var(--orange);color:#fff} .ecard.er .elbl{color:rgba(255,255,255,.8)}
+.ecard.eb{background:var(--teal-l)} .ecard.eb .eico{color:var(--teal)}
+.ecard.ew{background:var(--wa);color:#fff;cursor:pointer} .ecard.ew .eico{color:var(--wa)} .ecard.ew .elbl{color:#fff}
+
+/* Seguro: cubre / no cubre */
+.cover{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.cv{border-radius:14px;padding:12px;font-size:14px}
+.cv h4{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
+.cv h4 .ic{width:20px;height:20px}
+.cv.yes{background:var(--teal-l)} .cv.yes h4{color:#08707a}
+.cv.no{background:var(--orange-l)} .cv.no h4{color:#b35f00}
+.cv ul{list-style:none} .cv li{margin-bottom:4px}
+
+/* Auxilio vial */
+.km{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.km span{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:999px}
+.km .k1{background:var(--teal);color:#fff} .km .k2{background:var(--blue);color:#fff}
+.atbl{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.atbl th{background:var(--navy);color:#fff;font-weight:700;padding:9px 8px;text-align:left;font-size:12.5px}
+.atbl th:nth-child(2){background:var(--teal)} .atbl th:nth-child(3){background:var(--blue)}
+.atbl td{padding:9px 8px;border-top:1px solid var(--line);vertical-align:top}
+.atbl tr:nth-child(even) td{background:var(--sand)}
+.atbl td:first-child{font-weight:700;color:var(--navy)}
+.srv{display:flex;gap:8px;align-items:flex-start}
+.srv .ic{width:18px;height:18px;color:var(--teal);margin-top:2px}
+.na{color:#8a97a5}
+.tok{display:inline-block;background:var(--teal);color:#fff;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
+
+/* Zonas */
+.zone-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.zone-col{border-radius:14px;padding:12px}
+.ztitle{display:flex;align-items:center;gap:6px;font-size:13.5px;font-weight:800;margin-bottom:8px;text-transform:uppercase;letter-spacing:.03em}
+.ztitle .ic{width:20px;height:20px}
+.zs{background:var(--teal-l)} .zs .ztitle{color:#08707a}
+.zc{background:var(--orange-l)} .zc .ztitle{color:#b35f00}
+.zlist{list-style:none;font-size:14px}
+.zlist li{display:flex;gap:6px;align-items:flex-start;padding:3px 0}
+.zlist .ic{width:16px;height:16px;margin-top:3px}
+.zs .zlist .ic{color:var(--teal)} .zc .zlist .ic{color:var(--orange)}
+
+/* Ambiente: 26 % protegido */
+.eco{display:flex;gap:16px;align-items:center;background:var(--teal-l);border-radius:14px;padding:14px;margin-bottom:12px}
+.donut{width:110px;height:110px;flex-shrink:0}
+.eco p{font-size:14px}
+.eco b.big{display:block;font-size:13px;font-weight:800;text-transform:uppercase;color:#08707a;letter-spacing:.04em;margin-bottom:2px}
+
+/* Links */
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.lcard{display:flex;align-items:center;gap:12px;background:var(--sand);border:2px solid transparent;border-radius:14px;padding:10px 12px;text-decoration:none;color:var(--ink);min-height:60px}
+.lcard:hover{border-color:var(--teal)}
+.lico{width:40px;height:40px;border-radius:12px;background:var(--navy);color:var(--yellow);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.lico .ic{width:20px;height:20px}
+.lname{font-size:14px;font-weight:800;color:var(--navy);line-height:1.3}
+.ldesc{font-size:12.5px;color:var(--soft);font-weight:500}
+.larr{margin-left:auto;color:var(--teal);display:flex}
+.larr .ic{width:18px;height:18px}
+.lcard.lw{background:#e9f9ef} .lcard.lw .lico{background:var(--wa);color:#fff}
+
+/* Tarjeta de bolsillo */
+.pocket{margin:6px 14px 14px;border-radius:var(--rad);overflow:hidden;border:2px solid var(--navy);background:#fff}
+.pocket-hdr{background:var(--navy);color:#fff;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pocket-title{font-weight:800;font-size:15px;display:flex;align-items:center;gap:8px}
+.pocket-title .ic{color:var(--yellow)}
+.pocket-sub{font-size:12px;opacity:.85;margin-top:2px}
+.print-btn{display:inline-flex;align-items:center;gap:6px;background:var(--orange);color:#fff;border:0;border-radius:999px;min-height:42px;padding:0 14px;font:700 13px Montserrat,sans-serif;cursor:pointer;white-space:nowrap}
+.print-btn .ic{width:18px;height:18px}
+.pocket-body{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:14px}
+.pt{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--teal);margin-bottom:8px}
+.prow{display:flex;justify-content:space-between;gap:8px;font-size:13.5px;padding:5px 0;border-bottom:1px dashed var(--line)}
+.prow strong{color:var(--navy);font-weight:800;white-space:nowrap}
+.ptips{list-style:none;font-size:13.5px}
+.ptips li{display:flex;gap:8px;align-items:flex-start;padding:3px 0}
+.ptips .ic{width:16px;height:16px;color:var(--orange);margin-top:3px}
+
+footer{background:var(--navy);color:#fff;text-align:center;padding:18px 16px 84px;font-size:13px}
+footer .lema{color:#fff;margin-bottom:6px}
+footer .lema span{color:var(--yellow)}
+footer small{display:block;opacity:.7;font-size:11px;margin-top:8px}
+footer small a{color:#fff;font-weight:500}
+
+.fab-wa{position:fixed;bottom:18px;right:18px;width:56px;height:56px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(13,27,42,.3);z-index:9;text-decoration:none}
+.fab-wa .ic{width:28px;height:28px;fill:currentColor;stroke:none}
+.fab-top{position:fixed;bottom:84px;right:24px;width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;border:0;display:none;align-items:center;justify-content:center;cursor:pointer;z-index:9;box-shadow:0 4px 12px rgba(13,27,42,.25)}
+.fab-top .ic{width:20px;height:20px}
+
+@media (max-width:560px){
+  .brand-logo{height:40px}
+  .topbar{padding:10px 12px}
+  .wa-pill span{display:none}
+  .wa-pill{padding:0 10px}
+  .hero::before{background:linear-gradient(180deg,rgba(255,255,255,.95) 0%,rgba(255,255,255,.9) 70%,rgba(255,255,255,.8) 100%)}
+  .nav-grid{grid-template-columns:1fr 1fr}
+  .cover,.zone-row,.pocket-body{grid-template-columns:1fr}
+  .eco{flex-direction:column;text-align:center}
+  .atbl{font-size:12.5px}
+  .atbl th,.atbl td{padding:8px 6px}
+}
+@media print{
+  body{background:#fff;max-width:none}
+  .nav-grid,.fab-wa,.fab-top,.print-btn,.wa-pill,.lang-link{display:none!important}
+  .sec-body{display:block!important}
+  .chev{display:none}
+  .sec,.pocket,.tile,.ecard{break-inside:avoid}
+  .hero{background:#fff}
+  footer{padding-bottom:18px}
+}
+</style>
+</head>
+<body>
+
+<!-- Íconos de línea -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 17h14M3 17v-4l2-5a2 2 0 0 1 1.9-1.4h10.2A2 2 0 0 1 19 8l2 5v4"/><path d="M3 13h18"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></symbol>
+  <symbol id="i-road" viewBox="0 0 24 24"><path d="M8 3 4 21M16 3l4 18M12 4v2M12 10v3M12 17v3"/></symbol>
+  <symbol id="i-siren" viewBox="0 0 24 24"><path d="M7 18v-6a5 5 0 0 1 10 0v6"/><path d="M5 21h14v-3H5zM12 3v2M4.2 6.2l1.4 1.4M19.8 6.2l-1.4 1.4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4M12 15v2"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 11l2 2 4-4M9 17h6"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 1 2-2h2l2-2h6l2 2h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-triangle" viewBox="0 0 24 24"><path d="M12 3 2 20h20z"/><path d="M12 9l-4.5 8h9z"/></symbol>
+  <symbol id="i-nav" viewBox="0 0 24 24"><path d="M3 11 21 3l-8 18-2-8z"/></symbol>
+  <symbol id="i-fuel" viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M4 10h10"/><path d="M14 8h2a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-3-3"/></symbol>
+  <symbol id="i-belt" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><path d="M7 21v-7a5 5 0 0 1 10 0v7"/><path d="M8 11l8 9"/></symbol>
+  <symbol id="i-nophone" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/><circle cx="12" cy="12" r="10"/><path d="M5 5l14 14"/></symbol>
+  <symbol id="i-glass" viewBox="0 0 24 24"><path d="M8 3h8l-1 9a3 3 0 0 1-6 0zM12 15v5M8 21h8M9 7h6"/></symbol>
+  <symbol id="i-pothole" viewBox="0 0 24 24"><path d="M3 20h18M5 16c2-3 4 1 7-2s5 0 7 2"/><path d="M12 3l3 6H9z"/><path d="M12 5.5v1.5"/></symbol>
+  <symbol id="i-rain" viewBox="0 0 24 24"><path d="M20 14.6A4.5 4.5 0 0 0 17.5 6a6 6 0 0 0-11.4 2A4 4 0 0 0 6 16h1"/><path d="M9 14l-1 3M13 14l-1 3M17 14l-1 3M11 19l-1 2M15 19l-1 2"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.2L4 21l1.8-5.1A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></symbol>
+  <symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-4-3-6-4-9-1 2-2 3-3 3 0-3-1-5-3-7 0 4-4 7-4 13a7 7 0 0 0 7 7z"/><path d="M12 22a3 3 0 0 1-3-3c0-2 2-3 3-5 1 2 3 3 3 5a3 3 0 0 1-3 3z"/></symbol>
+  <symbol id="i-badge" viewBox="0 0 24 24"><path d="M12 2l2.5 2.5H18v3.5L20.5 10 18 12.5V16h-3.5L12 18.5 9.5 16H6v-3.5L3.5 10 6 7.5V4.5h3.5z" transform="translate(0 1.5)"/><circle cx="12" cy="11.5" r="2.5"/></symbol>
+  <symbol id="i-hosp" viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M12 9v6M9 12h6"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-5-5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-5M12 8h.01"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+  <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 7h12l1 14H5z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></symbol>
+  <symbol id="i-parking" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 21v-1a6 6 0 0 1 12 0v1"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M22 21v-1a6 6 0 0 0-4-5.6"/></symbol>
+  <symbol id="i-passport" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M9 17h6"/></symbol>
+  <symbol id="i-pump" viewBox="0 0 24 24"><path d="M3 21h12M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16"/><path d="M7 7h4v3H7zM14 11h2l3 3v4a1.5 1.5 0 0 1-3 0v-3"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.7 6.3 9.5a7 7 0 1 0 11.4 0z"/></symbol>
+  <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5a3 3 0 0 0-3-1.5c-1.7 0-3 .9-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2a3 3 0 0 1-3-1.5M12 6v2M12 16v2"/></symbol>
+  <symbol id="i-house" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8M5 9.5V21h14V9.5"/><path d="M9 21v-5l2-2-1-2 2-2"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></symbol>
+  <symbol id="i-paw" viewBox="0 0 24 24"><circle cx="6" cy="10" r="2"/><circle cx="10" cy="5.5" r="2"/><circle cx="14" cy="5.5" r="2"/><circle cx="18" cy="10" r="2"/><path d="M12 11c-3 0-6 4-6 7a3 3 0 0 0 3 3c1.2 0 2-.6 3-.6s1.8.6 3 .6a3 3 0 0 0 3-3c0-3-3-7-6-7z"/></symbol>
+  <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 12C12 7 8 5 4 5c0 4 3 7 8 7zM12 14c0-4 3-6 8-6 0 4-3 6-8 6"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15"/><path d="M10 11v6M14 11v6"/></symbol>
+  <symbol id="i-volume" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 9.5a4 4 0 0 1 0 5"/></symbol>
+  <symbol id="i-trail" viewBox="0 0 24 24"><path d="M4 21c4-2 2-6 6-8s4-6 2-9"/><path d="M14 21c3-1 2-4 5-6"/><circle cx="18" cy="5" r="2"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12c2 0 3-2 5-2s3 2 5 2 3-2 5-2 3 2 5 2M2 17c2 0 3-2 5-2s3 2 5 2 3-2 5-2 3 2 5 2M2 7c2 0 3-2 5-2s3 2 5 2 3-2 5-2 3 2 5 2"/></symbol>
+  <symbol id="i-bottle" viewBox="0 0 24 24"><path d="M10 2h4v3l2 3v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8l2-3z"/><path d="M8 12h8M8 16h8"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-tow" viewBox="0 0 24 24"><path d="M2 17V9h7l3 4h5v4"/><circle cx="6" cy="17" r="2"/><circle cx="15" cy="17" r="2"/><path d="M17 13l4-7M21 6v5"/></symbol>
+  <symbol id="i-taxi" viewBox="0 0 24 24"><path d="M10 3h4l1 3M5 17h14M3 17v-4l2-5h14l2 5v4"/><path d="M3 13h18"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 20V6M2 16h20v4M22 16v-4a3 3 0 0 0-3-3h-8v7"/><circle cx="6.5" cy="11.5" r="2"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+  <symbol id="i-flash" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m11 12 9-9M17 6l3 3M14 9l2 2"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4Zm-3.3 4c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.3 3.2c.2.2 2.2 3.4 5.3 4.6 2.6 1 3.1.8 3.7.8.6-.1 1.8-.7 2-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.4l-2-1c-.3-.1-.5-.1-.7.2l-.9 1.1c-.2.2-.3.2-.6.1a7.4 7.4 0 0 1-3.7-3.2c-.3-.5.3-.4.8-1.4.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5Z"/></symbol>
+ </defs>
+</svg>
+
+<header class="topbar">
+  <img class="brand-logo" src="img/logo.png" width="420" height="125" alt="Escápate Rent a Car">
+  <div class="top-r">
+    <a class="pill wa-pill" href="https://wa.me/50687937272" target="_blank" rel="noopener" aria-label="WhatsApp +506 8793-7272"><svg class="ic" style="fill:currentColor;stroke:none"><use href="#i-wa"/></svg><span>+506 8793-7272</span></a>
+    <a class="pill lang-link" href="Escapate_Safety_Guide_EN.html"><svg class="ic"><use href="#i-globe"/></svg>English</a>
+  </div>
+</header>
+
+<section class="hero">
+ <div class="hero-in">
+  <span class="kicker"><svg class="ic"><use href="#i-shield"/></svg>Guía de Seguridad para Turistas</span>
+  <h1>¡Bienvenido a Costa Rica! 🇨🇷</h1>
+  <div class="bar"></div>
+  <p class="lema">Libertad para ir. <span>Razones para volver.</span></p>
+  <p class="slogan">Su aventura nuestra pasión, su seguridad nuestro compromiso</p>
+  <p class="hero-sub">Seleccione un tema para comenzar su aventura con tranquilidad.</p>
+  <nav class="nav-grid" aria-label="Temas">
+   <button class="nav-btn" onclick="go('1')"><svg class="ic"><use href="#i-car"/></svg>Antes de la Aventura</button>
+   <button class="nav-btn" onclick="go('2')"><svg class="ic"><use href="#i-road"/></svg>Consejos Viales</button>
+   <button class="nav-btn" onclick="go('3')"><svg class="ic"><use href="#i-siren"/></svg>Colisiones / Emergencias</button>
+   <button class="nav-btn" onclick="go('4')"><svg class="ic"><use href="#i-phone"/></svg>Números de Emergencia</button>
+   <button class="nav-btn" onclick="go('5')"><svg class="ic"><use href="#i-shield"/></svg>Seguro del Auto</button>
+   <button class="nav-btn" onclick="go('6')"><svg class="ic"><use href="#i-wrench"/></svg>Auxilio Vial</button>
+   <button class="nav-btn" onclick="go('7')"><svg class="ic"><use href="#i-lock"/></svg>Seguridad Personal</button>
+   <button class="nav-btn" onclick="go('8')"><svg class="ic"><use href="#i-map"/></svg>Zonas</button>
+   <button class="nav-btn" onclick="go('9')"><svg class="ic"><use href="#i-sun"/></svg>Recomendaciones</button>
+   <button class="nav-btn" onclick="go('10')"><svg class="ic"><use href="#i-leaf"/></svg>Ambiente</button>
+   <button class="nav-btn" onclick="go('11')"><svg class="ic"><use href="#i-link"/></svg>Links de Interés</button>
+  </nav>
+ </div>
+</section>
+
+<div class="quick" aria-label="Números clave">
+  <div class="qc"><svg class="ic"><use href="#i-siren"/></svg><b>911</b><small>Emergencias</small></div>
+  <div class="qc q2"><svg class="ic"><use href="#i-wrench"/></svg><b>800-7825-4827</b><small>Quálitas Auxilio Vial</small></div>
+  <a class="qc q3" href="https://wa.me/50687937272" target="_blank" rel="noopener"><svg class="ic" style="fill:currentColor;stroke:none"><use href="#i-wa"/></svg><b>+506 8793-7272</b><small>Escápate WhatsApp</small></a>
+</div>
+
+<main class="content">
+
+<section class="sec" id="s1">
+  <div class="sec-hdr" onclick="tog('1')">
+    <div class="sec-ico"><svg class="ic"><use href="#i-car"/></svg></div>
+    <div class="sec-title"><span class="sec-num">Tema 1</span>Antes de la Aventura</div>
+    <span class="chev" id="c1"><svg class="ic"><use href="#i-down"/></svg></span>
+  </div>
+  <div class="dvd"></div>
+  <div class="sec-body" id="b1">
+   <div class="tiles">
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-clip"/></svg></div><div><b>Inspección</b><p>Revise llantas, luces, frenos y nivel de combustible al recoger el vehículo.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-camera"/></svg></div><div><b>Evidencia</b><p>Tome fotos de todo el auto — todos los ángulos, incluyendo interior. Lo protege de reclamos.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-file"/></svg></div><div><b>Documentos</b><p>Lleve siempre el contrato de renta, número de placa y su pasaporte.</p></div></div>
+    <div class="tile warn"><div class="tile-ico"><svg class="ic"><use href="#i-triangle"/></svg></div><div><b>Kit obligatorio</b><p>Verifique dos triángulos reflectivos, chaleco y extintor — exigidos por ley.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-nav"/></svg></div><div><b>Waze</b><p>Use Waze para navegar. ¿Dudas con una ruta? Escríbanos al <a href="https://wa.me/50687937272">+506 8793-7272</a> antes de salir.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-fuel"/></svg></div><div><b>Combustible</b><p>Salga siempre con el tanque lleno. En zonas rurales las gasolineras son escasas.</p></div></div>
+   </div>
+  </div>
+</section>
+
+<section class="sec" id="s2">
+  <div class="sec-hdr" onclick="tog('2')">
+    <div class="sec-ico"><svg class="ic"><use href="#i-road"/></svg></div>
+    <div class="sec-title"><span class="sec-num">Tema 2</span>Consejos de Seguridad Vial</div>
+    <span class="chev" id="c2"><svg class="ic"><use href="#i-down"/></svg></span>
+  </div>
+  <div class="dvd"></div>
+  <div class="sec-body" id="b2">
+   <div class="signs" role="img" aria-label="Velocidad máxima 100 km/h en autopistas y 40 km/h en zonas urbanas; límite de alcohol 0.5 g/L">
+    <div class="sign"><div class="disc"><b>100</b><small>km/h</small></div><p>Velocidad máx. en autopistas</p></div>
+    <div class="sign"><div class="disc"><b>40</b><small>km/h</small></div><p>Velocidad máx. en zonas urbanas</p></div>
+    <div class="sign"><div class="disc alc"><b>0.5</b><small>g/L</small></div><p>Límite de alcohol. Las sanciones son severas.</p></div>
+   </div>
+   <div class="tiles">
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-belt"/></svg></div><div><b>Cinturón</b><p>Cinturón obligatorio para todos los ocupantes.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-nophone"/></svg></div><div><b>Celular</b><p>Prohibido usar el celular al manejar. Use manos libres o detenga el vehículo.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-pothole"/></svg></div><div><b>Carreteras secundarias</b><p>Huecos, puentes angostos, curvas cerradas. Maneje despacio.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-rain"/></svg></div><div><b>Época lluviosa (mayo–nov)</b><p>No cruce ríos ni zonas inundadas. Espere a que baje el nivel.</p></div></div>
+    <div class="tile warn"><div class="tile-ico"><svg class="ic"><use href="#i-moon"/></svg></div><div><b>Evite manejar de noche</b><p>En carreteras secundarias.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-chat"/></svg></div><div><b>¿Dudas con alguna ruta?</b><p>Contáctenos por WhatsApp al <a href="https://wa.me/50687937272">+506 8793-7272</a> — le orientamos al camino más seguro.</p></div></div>
+   </div>
+  </div>
+</section>
+
+<section class="sec alrt" id="s3">
+  <div class="sec-hdr" onclick="tog('3')">
+    <div class="sec-ico"><svg class="ic"><use href="#i-siren"/></svg></div>
+    <div class="sec-title"><span class="sec-num">Tema 3</span>Colisiones / Emergencias</div>
+    <span class="chev" id="c3"><svg class="ic"><use href="#i-down"/></svg></span>
+  </div>
+  <div class="dvd"></div>
+  <div class="sec-body" id="b3">
+   <div class="abox abox-n"><svg class="ic"><use href="#i-ban"/></svg><div><strong>LEY DE TRÁNSITO — Art. 36:</strong> Está <u>prohibido mover el vehículo</u> después de un accidente hasta que llegue la Policía de Tránsito, salvo que bloquee el tráfico activamente.</div></div>
+   <div class="abox abox-o"><svg class="ic"><use href="#i-triangle"/></svg><div><strong>KIT OBLIGATORIO:</strong> Coloque <strong>1 triángulo a 15 m adelante</strong> y <strong>1 triángulo a 90 m atrás</strong>. Póngase el <strong>chaleco reflectante</strong> antes de salir del vehículo.</div></div>
+   <div class="tri">
+    <div class="tri-t">Posición correcta</div>
+    <svg viewBox="0 0 360 120" role="img" aria-label="Diagrama: un triángulo 90 metros atrás del auto y otro 15 metros adelante">
+      <rect x="0" y="44" width="360" height="40" rx="6" fill="#4a5a6b"/>
+      <path d="M8 64h344" stroke="#fff" stroke-width="2.5" stroke-dasharray="12 10"/>
+      <!-- triángulo atrás -->
+      <path d="M22 60 34 38 46 60z" fill="#FF8A00" stroke="#fff" stroke-width="2"/>
+      <!-- auto (mira a la derecha) -->
+      <g transform="translate(262 46)">
+        <rect x="0" y="6" width="44" height="22" rx="6" fill="#0FA3B1"/>
+        <rect x="10" y="0" width="22" height="12" rx="4" fill="#0FA3B1"/>
+        <rect x="13" y="3" width="16" height="7" rx="2" fill="#e3f6f8"/>
+        <circle cx="10" cy="29" r="5" fill="#0D1B2A"/><circle cx="34" cy="29" r="5" fill="#0D1B2A"/>
+        <path d="M46 12l6-3M46 20l6 3" stroke="#FFC857" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+      <!-- triángulo adelante -->
+      <path d="M326 60 338 38 350 60z" fill="#FF8A00" stroke="#fff" stroke-width="2"/>
+      <!-- cotas -->
+      <path d="M34 98H262M34 92v12M262 92v12" stroke="#0D1B2A" stroke-width="2"/>
+      <path d="M308 98H338M308 92v12M338 92v12" stroke="#0D1B2A" stroke-width="2"/>
+      <text x="148" y="116" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="13" font-weight="800" fill="#0D1B2A">90 m atrás</text>
+      <text x="323" y="116" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="13" font-weight="800" fill="#0D1B2A">15 m adelante</text>
+      <text x="180" y="22" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="12" font-weight="700" fill="#163E63">Sentido de la vía →</text>
+    </svg>
+    <p class="tri-note">Póngase el chaleco reflectante antes de salir del vehículo.</p>
+   </div>
+   <ol class="steps">
+    <li>Mantenga la calma. Encienda las luces de emergencia.</li>
+    <li>Llame al <strong>911</strong> y contáctenos por <strong>WhatsApp <a href="https://wa.me/50687937272">+506 8793-7272</a></strong> de inmediato.</li>
+    <li>Tome fotos de placas, daños y personas <strong>antes de mover nada</strong>.</li>
+    <li><strong>No firme</strong> documentos ni haga acuerdos económicos sin consultarnos.</li>
+    <li>Si hay heridos, <strong>no los mueva</strong> salvo peligro inmediato.</li>
+   </ol>
+  </div>
+</section>
+
+<section class="sec alrt" id="s4">
+  <div class="sec-hdr" onclick="tog('4')">
+    <div class="sec-ico"><svg class="ic"><use href="#i-phone"/></svg></div>
+    <div class="sec-title"><span class="sec-num">Tema 4</span>Números de Emergencia</div>
+    <span class="chev" id="c4"><svg class="ic"><use href="#i-down"/></svg></span>
+  </div>
+  <div class="dvd"></div>
+  <div class="sec-body" id="b4">
+   <div class="egrid">
+    <div class="ecard er"><div class="eico"><svg class="ic"><use href="#i-siren"/></svg></div><div class="enum">911</div><div class="elbl">Emergencias</div></div>
+    <div class="ecard er"><div class="eico"><svg class="ic"><use href="#i-fire"/></svg></div><div class="enum">1118</div><div class="elbl">Bomberos</div></div>
+    <div class="ecard eb"><div class="eico"><svg class="ic"><use href="#i-wrench"/></svg></div><div class="enum sm">800-7825-4827</div><div class="elbl">Quálitas Auxilio Vial</div></div>
+    <div class="ecard"><div class="eico"><svg class="ic"><use href="#i-badge"/></svg></div><div class="enum">2295-3272</div><div class="elbl">Tránsito Nacional</div></div>
+    <div class="ecard"><div class="eico"><svg class="ic"><use href="#i-plus"/></svg></div><div class="enum">2257-9999</div><div class="elbl">Cruz Roja</div></div>
+    <div class="ecard"><div class="eico"><svg class="ic"><use href="#i-compass"/></svg></div><div class="enum">1192</div><div class="elbl">ICT Turismo</div></div>
+    <div class="ecard"><div class="eico"><svg class="ic"><use href="#i-search"/></svg></div><div class="enum">1800</div><div class="elbl">OIJ Robos</div></div>
+    <div class="ecard ew" onclick="window.open('https://wa.me/50687937272','_blank')"><div class="eico"><svg class="ic" style="fill:currentColor;stroke:none"><use href="#i-wa"/></svg></div><div class="enum sm">+506 8793-7272</div><div class="elbl">Escápate WhatsApp</div></div>
+   </div>
+  </div>
+</section>
+
+<section class="sec" id="s5">
+  <div class="sec-hdr" onclick="tog('5')">
+    <div class="sec-ico"><svg class="ic"><use href="#i-shield"/></svg></div>
+    <div class="sec-title"><span class="sec-num">Tema 5</span>Seguro del Auto</div>
+    <span class="chev" id="c5"><svg class="ic"><use href="#i-down"/></svg></span>
+  </div>
+  <div class="dvd"></div>
+  <div class="sec-body" id="b5">
+   <div class="abox abox-b"><svg class="ic"><use href="#i-info"/></svg><div>Su vehículo está asegurado con <strong>Quálitas Costa Rica</strong>. En caso de accidente, llame al <strong>911</strong> y contáctenos por <strong>WhatsApp <a href="https://wa.me/50687937272">+506 8793-7272</a></strong>. Tenga a mano la placa y el contrato.</div></div>
+   <div class="cover">
+    <div class="cv yes"><h4><svg class="ic"><use href="#i-check"/></svg>Cubre</h4><ul><li>Daños al vehículo y responsabilidad civil según las condiciones del contrato.</li></ul></div>
+    <div class="cv no"><h4><svg class="ic"><use href="#i-x"/></svg>No cubre</h4><ul><li>Daños por conducir bajo efectos del alcohol ni en zonas restringidas.</li></ul></div>
+   </div>
+   <div class="tiles">
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-file"/></svg></div><div><b>Deducible y exclusiones</b><p>Consulte su contrato para conocer el deducible y exclusiones específicas.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-link"/></svg></div><div><b>Condiciones generales</b><p><a href="https://www.qualitas.co.cr/web/qcr/condiciones-generales">www.qualitas.co.cr</a></p></div></div>
+   </div>
+  </div>
+</section>
+
+<section class="sec" id="s6">
+  <div class="sec-hdr" onclick="tog('6')">
+    <div class="sec-ico"><svg class="ic"><use href="#i-wrench"/></svg></div>
+    <div class="sec-title"><span class="sec-num">Tema 6</span>Auxilio Vial — Casos Menores</div>
+    <span class="chev" id="c6"><svg class="ic"><use href="#i-down"/></svg></span>
+  </div>
+  <div class="dvd"></div>
+  <div class="sec-body" id="b6">
+   <div class="abox abox-t"><svg class="ic"><use href="#i-phone"/></svg><div><strong>Quálitas Auxilio Vial: 800-QUALITAS (800-7825-4827)</strong><br>Taxi aeropuerto: <strong>2210-2400</strong></div></div>
+   <div class="km"><span class="k1"><svg class="ic" style="width:16px;height:16px"><use href="#i-pin"/></svg>Eventos &lt;75 km</span><span class="k2"><svg class="ic" style="width:16px;height:16px"><use href="#i-road"/></svg>Eventos &gt;75 km</span></div>
+   <table class="atbl">
+    <tr><th>Servicio</th><th>Eventos &lt;75 km</th><th>Eventos &gt;75 km</th></tr>
+    <tr><td><span class="srv"><svg class="ic"><use href="#i-pump"/></svg>Combustible</span></td><td>2 eventos (máx. 5 L)</td><td class="na">No aplica</td></tr>
+    <tr><td><span class="srv"><svg class="ic"><use href="#i-key"/></svg>Cambio llanta / corriente / cerrajero</span></td><td>2 eventos</td><td class="na">No aplica</td></tr>
+    <tr><td><span class="srv"><svg class="ic"><use href="#i-tow"/></svg>Grúa</span></td><td>2 × ₡50.000</td><td>2 × ₡150.000</td></tr>
+    <tr><td><span class="srv"><svg class="ic"><use href="#i-taxi"/></svg>Taxi (por evento)</span></td><td>2 × ₡50.000</td><td>2 × ₡55.000</td></tr>
+    <tr><td><span class="srv"><svg class="ic"><use href="#i-car"/></svg>Auto rentado de reemplazo</span></td><td class="na">No aplica</td><td>2 × ₡55.000</td></tr>
+    <tr><td><span class="srv"><svg class="ic"><use href="#i-bed"/></svg>Hotel por avería/accidente</span></td><td class="na">No aplica</td><td>2 × ₡55.000</td></tr>
+    <tr><td><span class="srv"><svg class="ic"><use href="#i-box"/></svg>Depósito y custodia</span></td><td class="na">No aplica</td><td>2 × ₡35.000</td></tr>
+    <tr><td><span class="srv"><svg class="ic"><use href="#i-plane"/></svg>Taxi aeropuerto</span></td><td colspan="2" style="text-align:center">2 traslados máx. ₡15.000 c/u</td></tr>
+    <tr><td><span class="srv"><svg class="ic"><use href="#i-info"/></svg>Orientación accidente/robo</span></td><td><span class="tok">Amparado</span></td><td><span class="tok">Amparado</span></td></tr>
+   </table>
+  </div>
+</section>
+
+<section class="sec" id="s7">
+  <div class="sec-hdr" onclick="tog('7')">
+    <div class="sec-ico"><svg class="ic"><use href="#i-lock"/></svg></div>
+    <div class="sec-title"><span class="sec-num">Tema 7</span>Seguridad Personal y de Pertenencias</div>
+    <span class="chev" id="c7"><svg class="ic"><use href="#i-down"/></svg></span>
+  </div>
+  <div class="dvd"></div>
+  <div class="sec-body" id="b7">
+   <div class="tiles">
+    <div class="tile warn"><div class="tile-ico"><svg class="ic"><use href="#i-bag"/></svg></div><div><b>Cero visibilidad</b><p>NUNCA deje bolsos, cámaras, pasaportes o laptop visibles en el auto.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-parking"/></svg></div><div><b>Parqueos</b><p>Use siempre parqueos vigilados. Evite lugares aislados, especialmente en playas.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-users"/></svg></div><div><b>Alguien merodeando</b><p>Si nota a alguien merodeando, busque un lugar con gente y contacte emergencias.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-passport"/></svg></div><div><b>Pasaporte</b><p>No deje el pasaporte original en el vehículo. Lleve fotocopia; el original en la caja fuerte del hotel.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-pump"/></svg></div><div><b>Falso problema mecánico</b><p>Si alguien simula un problema mecánico, continúe hasta una gasolinera o área pública antes de detenerse.</p></div></div>
+   </div>
+  </div>
+</section>
+
+<section class="sec calm" id="s8">
+  <div class="sec-hdr" onclick="tog('8')">
+    <div class="sec-ico"><svg class="ic"><use href="#i-map"/></svg></div>
+    <div class="sec-title"><span class="sec-num">Tema 8</span>Zonas Recomendadas y de Mayor Precaución</div>
+    <span class="chev" id="c8"><svg class="ic"><use href="#i-down"/></svg></span>
+  </div>
+  <div class="dvd"></div>
+  <div class="sec-body" id="b8">
+   <div class="abox abox-o"><svg class="ic"><use href="#i-alert"/></svg><div>Las zonas de precaución son áreas donde las autoridades recomiendan mayor atención, especialmente de noche.</div></div>
+   <div class="zone-row">
+    <div class="zone-col zs"><div class="ztitle"><svg class="ic"><use href="#i-check"/></svg>Zonas seguras</div>
+     <ul class="zlist">
+      <li><svg class="ic"><use href="#i-pin"/></svg>Escazú / Santa Ana</li>
+      <li><svg class="ic"><use href="#i-pin"/></svg>Los Yoses / Sabana</li>
+      <li><svg class="ic"><use href="#i-pin"/></svg>Liberia / Guanacaste</li>
+      <li><svg class="ic"><use href="#i-pin"/></svg>Manuel Antonio</li>
+      <li><svg class="ic"><use href="#i-pin"/></svg>La Fortuna / Arenal</li>
+      <li><svg class="ic"><use href="#i-pin"/></svg>Quepos / Tamarindo</li>
+      <li><svg class="ic"><use href="#i-pin"/></svg>Monteverde</li>
+      <li><svg class="ic"><use href="#i-pin"/></svg>Puerto Viejo (centro)</li>
+     </ul></div>
+    <div class="zone-col zc"><div class="ztitle"><svg class="ic"><use href="#i-alert"/></svg>Mayor precaución</div>
+     <ul class="zlist">
+      <li><svg class="ic"><use href="#i-pin"/></svg>Centro San José (noche)</li>
+      <li><svg class="ic"><use href="#i-pin"/></svg>Paso Canoas</li>
+      <li><svg class="ic"><use href="#i-pin"/></svg>Carreteras sin iluminar</li>
+      <li><svg class="ic"><use href="#i-pin"/></svg>Frontera Panamá (noche)</li>
+      <li><svg class="ic"><use href="#i-pin"/></svg>Playas aisladas sin vigilancia</li>
+     </ul></div>
+   </div>
+  </div>
+</section>
+
+<section class="sec calm" id="s9">
+  <div class="sec-hdr" onclick="tog('9')">
+    <div class="sec-ico"><svg class="ic"><use href="#i-sun"/></svg></div>
+    <div class="sec-title"><span class="sec-num">Tema 9</span>Recomendaciones Generales</div>
+    <span class="chev" id="c9"><svg class="ic"><use href="#i-down"/></svg></span>
+  </div>
+  <div class="dvd"></div>
+  <div class="sec-body" id="b9">
+   <div class="tiles">
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-drop"/></svg></div><div><b>Agua</b><p>Agua del grifo potable en la mayoría de zonas. En regiones rurales use agua embotellada.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-sun"/></svg></div><div><b>Sol</b><p>Use repelente y protector solar. El sol es intenso todo el año.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-coin"/></svg></div><div><b>Moneda</b><p>Colón (₡). Dólares aceptados en zonas turísticas. Propina 10% suele estar incluida.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-house"/></svg></div><div><b>Terremoto</b><p>Agáchese, cúbrase bajo una mesa sólida, no salga corriendo.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-bell"/></svg></div><div><b>Alertas</b><p>Descargue la app <strong>"Alerta Temprana CR"</strong> del CNE para alertas de desastres.</p></div></div>
+   </div>
+  </div>
+</section>
+
+<section class="sec calm" id="s10">
+  <div class="sec-hdr" onclick="tog('10')">
+    <div class="sec-ico"><svg class="ic"><use href="#i-leaf"/></svg></div>
+    <div class="sec-title"><span class="sec-num">Tema 10</span>Ambiente — Respeto a la Naturaleza</div>
+    <span class="chev" id="c10"><svg class="ic"><use href="#i-down"/></svg></span>
+  </div>
+  <div class="dvd"></div>
+  <div class="sec-body" id="b10">
+   <div class="eco">
+    <svg class="donut" viewBox="0 0 42 42" role="img" aria-label="Más del 26 % del territorio protegido">
+     <circle cx="21" cy="21" r="15.9" fill="#fff" stroke="#dfe6ec" stroke-width="6"/>
+     <circle cx="21" cy="21" r="15.9" fill="none" stroke="#0FA3B1" stroke-width="6" stroke-dasharray="26 74" stroke-dashoffset="25"/>
+     <text x="21" y="22" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="9" font-weight="800" fill="#0D1B2A">+26%</text>
+     <text x="21" y="28" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="3.4" font-weight="700" fill="#4a5a6b">protegido</text>
+    </svg>
+    <div><b class="big">Territorio protegido</b><p>Costa Rica protege más del <strong>26% de su territorio</strong> como reservas naturales. Como visitante, usted es parte de ese compromiso.</p></div>
+   </div>
+   <div class="tiles">
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-paw"/></svg></div><div><b>Fauna</b><p>Prohibido alimentar, tocar o capturar animales silvestres.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-sprout"/></svg></div><div><b>Flora</b><p>No corte ni extraiga plantas de áreas protegidas. Las multas son severas.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-trash"/></svg></div><div><b>Basura</b><p>Use los basureros designados. Tirar basura en playas o ríos es penalizado.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-volume"/></svg></div><div><b>Ruido</b><p>En parques nacionales mantenga volumen bajo para no perturbar la fauna.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-trail"/></svg></div><div><b>Senderos</b><p>Permanezca en senderos habilitados. Salirse daña el ecosistema.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-wave"/></svg></div><div><b>Playas</b><p>Use protector solar "reef safe" — los químicos dañan los arrecifes de coral.</p></div></div>
+    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-bottle"/></svg></div><div><b>Plásticos</b><p>Costa Rica impulsa reducción de plásticos de un solo uso. Lleve botella reutilizable.</p></div></div>
+   </div>
+  </div>
+</section>
+
+<section class="sec" id="s11">
+  <div class="sec-hdr" onclick="tog('11')">
+    <div class="sec-ico"><svg class="ic"><use href="#i-link"/></svg></div>
+    <div class="sec-title"><span class="sec-num">Tema 11</span>Links de Interés</div>
+    <span class="chev" id="c11"><svg class="ic"><use href="#i-down"/></svg></span>
+  </div>
+  <div class="dvd"></div>
+  <div class="sec-body" id="b11">
+   <div class="lgrid">
+    <a class="lcard lw" href="https://wa.me/50687937272" target="_blank" rel="noopener"><div class="lico"><svg class="ic" style="fill:currentColor;stroke:none"><use href="#i-wa"/></svg></div><div><div class="lname">Escápate — WhatsApp</div><div class="ldesc">Soporte directo · +506 8793-7272</div></div><div class="larr"><svg class="ic"><use href="#i-ext"/></svg></div></a>
+    <a class="lcard" href="https://www.visitcostarica.com" target="_blank" rel="noopener"><div class="lico"><svg class="ic"><use href="#i-compass"/></svg></div><div><div class="lname">Visit Costa Rica — ICT</div><div class="ldesc">Portal oficial de turismo</div></div><div class="larr"><svg class="ic"><use href="#i-ext"/></svg></div></a>
+    <a class="lcard" href="https://www.waze.com" target="_blank" rel="noopener"><div class="lico"><svg class="ic"><use href="#i-nav"/></svg></div><div><div class="lname">Waze</div><div class="ldesc">Navegación GPS con tráfico en tiempo real</div></div><div class="larr"><svg class="ic"><use href="#i-ext"/></svg></div></a>
+    <a class="lcard" href="https://www.qualitas.co.cr" target="_blank" rel="noopener"><div class="lico"><svg class="ic"><use href="#i-shield"/></svg></div><div><div class="lname">Quálitas Costa Rica</div><div class="ldesc">Seguro del vehículo — cobertura y talleres</div></div><div class="larr"><svg class="ic"><use href="#i-ext"/></svg></div></a>
+    <a class="lcard" href="https://www.sinac.go.cr" target="_blank" rel="noopener"><div class="lico"><svg class="ic"><use href="#i-leaf"/></svg></div><div><div class="lname">SINAC — Parques Nacionales</div><div class="ldesc">Sistema Nacional de Áreas de Conservación</div></div><div class="larr"><svg class="ic"><use href="#i-ext"/></svg></div></a>
+    <a class="lcard" href="https://www.cne.go.cr" target="_blank" rel="noopener"><div class="lico"><svg class="ic"><use href="#i-bell"/></svg></div><div><div class="lname">CNE — Alerta Temprana</div><div class="ldesc">Alertas de desastres naturales</div></div><div class="larr"><svg class="ic"><use href="#i-ext"/></svg></div></a>
+    <a class="lcard" href="https://www.ccss.sa.cr" target="_blank" rel="noopener"><div class="lico"><svg class="ic"><use href="#i-hosp"/></svg></div><div><div class="lname">CCSS — Hospitales</div><div class="ldesc">Localizador de hospitales y EBAIS</div></div><div class="larr"><svg class="ic"><use href="#i-ext"/></svg></div></a>
+    <a class="lcard" href="https://dolarhoycr.com/" target="_blank" rel="noopener"><div class="lico"><svg class="ic"><use href="#i-coin"/></svg></div><div><div class="lname">Dólar Hoy CR — Tipo de Cambio</div><div class="ldesc">Tipo de cambio dólar · BCCR actualizado</div></div><div class="larr"><svg class="ic"><use href="#i-ext"/></svg></div></a>
+   </div>
+  </div>
+</section>
+</main>
+
+<section class="pocket">
+  <div class="pocket-hdr">
+    <div><div class="pocket-title"><svg class="ic"><use href="#i-clip"/></svg>Tarjeta de Bolsillo — Escápate Rent a Car</div><div class="pocket-sub">Imprima y lleve siempre consigo · Ley de Tránsito Art. 36 aplica</div></div>
+    <button class="print-btn" onclick="window.print()"><svg class="ic"><use href="#i-print"/></svg>Imprimir</button>
+  </div>
+  <div class="pocket-body">
+    <div>
+      <div class="pt">Números clave</div>
+      <div class="prow"><span>Emergencias</span><strong>911</strong></div>
+      <div class="prow"><span>Bomberos</span><strong>1118</strong></div>
+      <div class="prow"><span>Cruz Roja</span><strong>2257-9999</strong></div>
+      <div class="prow"><span>Quálitas Auxilio</span><strong>800-7825-4827</strong></div>
+      <div class="prow"><span>Tránsito</span><strong>2295-3272</strong></div>
+      <div class="prow"><span>Escápate WA</span><strong>+506 8793-7272</strong></div>
+    </div>
+    <div>
+      <div class="pt">Si hay colisión</div>
+      <ul class="ptips">
+        <li><svg class="ic"><use href="#i-ban"/></svg><span>NO mover el vehículo (Art. 36)</span></li>
+        <li><svg class="ic"><use href="#i-flash"/></svg><span>Luces de emergencia encendidas</span></li>
+        <li><svg class="ic"><use href="#i-triangle"/></svg><span>15 m adelante · 90 m atrás</span></li>
+        <li><svg class="ic"><use href="#i-users"/></svg><span>Chaleco reflectante puesto</span></li>
+        <li><svg class="ic"><use href="#i-phone"/></svg><span>Llamar al 911</span></li>
+        <li><svg class="ic"><use href="#i-camera"/></svg><span>Fotos antes de mover nada</span></li>
+        <li><svg class="ic"><use href="#i-file"/></svg><span>No firmar documentos</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="lema">Libertad para ir. <span>Razones para volver.</span></p>
+  <p>© Escápate Rent a Car · Distribuidor Sumintec CR S.A. · Costa Rica · Pura Vida</p>
+  <small>Foto de fondo: Volcán Arenal, por Rhododendrites, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, de <a href="https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p)_(cropped).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>.</small>
+</footer>
+<a class="fab-wa" href="https://wa.me/50687937272" target="_blank" rel="noopener" title="WhatsApp Escápate" aria-label="WhatsApp Escápate"><svg class="ic"><use href="#i-wa"/></svg></a>
+<button class="fab-top" id="ftop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba"><svg class="ic"><use href="#i-up"/></svg></button>
+<script>
+function tog(id){
+  var b=document.getElementById('b'+id);
+  var c=document.getElementById('c'+id);
+  if(!b||!c)return;
+  var open=b.style.display==='block';
+  b.style.display=open?'none':'block';
+  c.style.transform=open?'rotate(-90deg)':'rotate(0deg)';
+}
+function go(id){
+  var b=document.getElementById('b'+id);
+  var c=document.getElementById('c'+id);
+  if(!b||!c)return;
+  b.style.display='block';
+  c.style.transform='rotate(0deg)';
+  setTimeout(function(){
+    var el=document.getElementById('s'+id);
+    if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
+  },80);
+}
+window.addEventListener('scroll',function(){
+  var btn=document.getElementById('ftop');
+  if(btn)btn.style.display=window.scrollY>300?'flex':'none';
+});
+</script>
+</body>
+</html>
