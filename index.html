@@ -94,6 +94,29 @@ strong{font-weight:700}
 .cats span{flex:1;text-align:center;font-weight:800;font-size:16px;padding:8px 0;color:#fff}
 .cats .ca{background:#b35f00}.cats .cb{background:var(--orange)}.cats .cc{background:var(--yellow);color:var(--navy)}.cats .cd{background:var(--teal)}.cats .ce{background:#8a97a5}
 .cats-l{display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;color:var(--soft);margin-bottom:12px}
+.pts{display:flex;margin:-2px 0 4px}.pts span{flex:1;text-align:center;font-size:12px;font-weight:700;color:#b35f00}.pts b{font-size:14px}
+.catA{background:#fff;border:2px solid #b35f00;border-radius:12px;padding:10px 12px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:13.5px}
+.catA>b{color:#b35f00;font-weight:800;width:100%}.catA span{display:inline-flex;align-items:center;gap:6px;font-weight:600}.catA .ic{width:18px;height:18px;color:#b35f00}
+.docs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.doc{background:var(--sand);border-radius:14px;padding:12px 6px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--navy);line-height:1.25}
+.doc .eico{border:2px solid var(--teal);color:var(--blue)}
+.tl{display:grid;grid-template-columns:1fr 1.1fr 1fr;align-items:start;gap:6px;background:var(--sand);border-radius:14px;padding:12px 8px}
+.tl-p{text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}.tl-p b{font-size:13px;color:var(--navy);line-height:1.2}.tl-p small{font-size:11.5px;color:var(--soft);font-weight:600;line-height:1.25}
+.tl-p .eico{background:var(--navy);color:var(--yellow)}.tl-p .eico.end{background:var(--orange);color:#fff}
+.tl-a{position:relative;height:44px;display:flex;align-items:center;justify-content:center}
+.tl-a::before{content:"";position:absolute;left:0;right:8px;top:50%;height:4px;margin-top:-2px;background:var(--teal);border-radius:2px}
+.tl-a::after{content:"";position:absolute;right:0;top:50%;margin-top:-7px;border:7px solid transparent;border-left:10px solid var(--teal);border-right:0}
+.tl-a span{position:relative;background:#fff;border:2px solid var(--teal);color:#08707a;font-weight:800;font-size:12px;border-radius:999px;padding:3px 8px;white-space:nowrap}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.plate{display:inline-block;background:#fff;border:3px solid var(--navy);border-radius:8px;padding:2px 10px;font-weight:800;font-size:18px;letter-spacing:.08em;color:var(--navy);box-shadow:inset 0 -5px 0 var(--blue-l)}
+.plate em{font-style:normal;background:var(--yellow);border-radius:4px;padding:0 3px}
+.plate-ex{display:flex;align-items:center;gap:12px;margin-bottom:10px;font-size:13px;font-weight:600}
+.day.on{background:var(--orange)}.day.on b{color:#fff}
+.plgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.plx{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--orange-l);border-radius:14px;padding:12px}
+.plx .ic{width:34px;height:34px;color:#fff;background:#b35f00;border-radius:50%;padding:6px;stroke-width:3}
+.plc{display:flex;align-items:center;gap:8px;background:var(--orange-l);border-radius:12px;padding:10px;font-size:13px;font-weight:600;line-height:1.3}
+.plc .ic{width:20px;height:20px;color:#b35f00}
 .h4{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--navy);margin:16px 0 8px;display:flex;align-items:center;gap:6px}
 .h4 .ic{width:20px;height:20px;color:var(--teal)}
 .days{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:4px 0 6px}
@@ -415,43 +438,62 @@ footer small a{color:#fff;font-weight:500}
   </div>
   <div class="dvd"></div>
   <div class="sec-body" id="b12">
-   <div class="abox abox-n"><svg class="ic"><use href="#i-file"/></svg><div><strong>Ley de Tránsito N.° 9078.</strong> Las multas van de la categoría A, la más grave, a la E, la más leve. Las faltas de categoría A suman 6 puntos a la licencia y las de categoría B, 4 puntos.</div></div>
-   <div class="cats" role="img" aria-label="Categorías de multa de la A, la más grave, a la E, la más leve"><span class="ca">A</span><span class="cb">B</span><span class="cc">C</span><span class="cd">D</span><span class="ce">E</span></div>
-   <div class="cats-l"><span>Más grave</span><span>Más leve</span></div>
-   <div class="tiles">
-    <div class="tile warn"><div class="tile-ico"><svg class="ic"><use href="#i-glass"/></svg></div><div><b>Categoría A: alcohol</b><p>Manejar por encima del límite de alcohol.</p></div></div>
-    <div class="tile warn"><div class="tile-ico"><svg class="ic"><use href="#i-flash"/></svg></div><div><b>Categoría A: más de 120 km/h</b><p>En cualquier vía pública. Las maniobras temerarias con el vehículo también son categoría A.</p></div></div>
+   <div class="abox abox-n"><svg class="ic"><use href="#i-file"/></svg><div><strong>Ley de Tránsito N.° 9078.</strong> Lo esencial para manejar tranquilo en Costa Rica.</div></div>
+
+   <div class="tri"><div class="tri-t">Velocidad máxima cuando no hay señal</div>
+    <svg viewBox="0 0 360 132" role="img" aria-label="Escala de velocidad: 25 km/h en escuelas y centros de salud, 50 km/h en zona urbana densa y mínimo en autopista, 60 km/h en otras vías sin señal, más de 120 km/h es categoría A">
+      <defs><linearGradient id="vg" x1="0" x2="1"><stop offset="0" stop-color="#0FA3B1"/><stop offset=".45" stop-color="#FFC857"/><stop offset=".85" stop-color="#FF8A00"/><stop offset="1" stop-color="#b35f00"/></linearGradient></defs>
+      <rect x="20" y="58" width="320" height="16" rx="8" fill="url(#vg)"/>
+      <rect x="315.4" y="58" width="24.600000000000023" height="16" rx="0" fill="#b35f00"/>
+      
+      <circle cx="81.5" cy="66" r="11" fill="#fff" stroke="#0D1B2A" stroke-width="2.5"/><text x="81.5" y="70" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="11" font-weight="800" fill="#0D1B2A">25</text><circle cx="143.1" cy="66" r="11" fill="#fff" stroke="#0D1B2A" stroke-width="2.5"/><text x="143.1" y="70" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="11" font-weight="800" fill="#0D1B2A">50</text><circle cx="167.7" cy="66" r="11" fill="#fff" stroke="#0D1B2A" stroke-width="2.5"/><text x="167.7" y="70" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="11" font-weight="800" fill="#0D1B2A">60</text>
+      <circle cx="315.4" cy="66" r="13" fill="#b35f00" stroke="#fff" stroke-width="2.5"/><text x="315.4" y="70" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="11" font-weight="800" fill="#fff">120</text>
+      <path d="M81.5 54V40M167.7 54V40M143.1 78V92M315.4 80V92" stroke="#0D1B2A" stroke-width="1.5"/>
+      <text x="81.5" y="22" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="11" font-weight="700" fill="#0D1B2A">Escuelas</text><text x="81.5" y="35" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="11" font-weight="500" fill="#0D1B2A">y salud</text><text x="167.7" y="22" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="11" font-weight="700" fill="#0D1B2A">Otras vías</text><text x="167.7" y="35" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="11" font-weight="500" fill="#0D1B2A">sin señal</text><text x="143.1" y="106" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="11" font-weight="700" fill="#0D1B2A">Urbana densa</text><text x="143.1" y="119" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="11" font-weight="500" fill="#0D1B2A">mín. autopista</text><text x="346" y="106" text-anchor="end" font-family="Montserrat,sans-serif" font-size="11" font-weight="700" fill="#b35f00">Más de 120:</text><text x="346" y="119" text-anchor="end" font-family="Montserrat,sans-serif" font-size="11" font-weight="500" fill="#b35f00">categoría A</text>
+      <text x="20" y="52" font-family="Montserrat,sans-serif" font-size="10" font-weight="600" fill="#4a5a6b">0</text>
+      <text x="340" y="52" text-anchor="end" font-family="Montserrat,sans-serif" font-size="10" font-weight="600" fill="#4a5a6b">km/h</text>
+    </svg>
+    <p class="tri-note">Si hay señal, manda la señal. En autopista, la máxima la indica la señal.</p>
    </div>
 
-   <div class="h4"><svg class="ic"><use href="#i-clip"/></svg>Documentos y equipo</div>
-   <div class="tiles">
-    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-passport"/></svg></div><div><b>Licencia y pasaporte</b><p>Su licencia vigente y el pasaporte con el sello de entrada.</p></div></div>
-    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-file"/></svg></div><div><b>Marchamo y revisión técnica</b><p>El auto debe circular con el marchamo y la revisión técnica (RTV) al día.</p></div></div>
-    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-triangle"/></svg></div><div><b>Triángulos, chaleco y extintor</b><p>Exigidos por ley. Vea cómo colocarlos en Colisiones / Emergencias.</p></div></div>
+   <div class="tri"><div class="tri-t">Categorías de multa</div>
+    <div class="cats" role="img" aria-label="Categorías de multa de la A, la más grave, a la E, la más leve"><span class="ca">A</span><span class="cb">B</span><span class="cc">C</span><span class="cd">D</span><span class="ce">E</span></div>
+    <div class="pts"><span><b>+6</b> puntos</span><span><b>+4</b> puntos</span><span></span><span></span><span></span></div>
+    <div class="cats-l"><span>Más grave</span><span>Más leve</span></div>
+    <div class="catA"><b>Categoría A</b><span><svg class="ic"><use href="#i-glass"/></svg>Alcohol por encima del límite</span><span><svg class="ic"><use href="#i-flash"/></svg>Más de 120 km/h</span><span><svg class="ic"><use href="#i-alert"/></svg>Maniobras temerarias</span></div>
    </div>
 
-   <div class="h4"><svg class="ic"><use href="#i-plane"/></svg>Para turistas</div>
-   <div class="tiles">
-    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-passport"/></svg></div><div><b>Licencia extranjera</b><p>Puede manejar con su licencia vigente durante la estadía que Migración le dio en el sello del pasaporte, hasta 180 días.</p></div></div>
-    <div class="tile"><div class="tile-ico"><svg class="ic"><use href="#i-coin"/></svg></div><div><b>Peajes</b><p>Se pagan en efectivo en colones o con Quick Pass. Algunas casetillas de la Ruta 27 aceptan dólares y dan el vuelto en colones.</p></div></div>
+   <div class="h4"><svg class="ic"><use href="#i-clip"/></svg>Lleve siempre</div>
+   <div class="docs"><div class="doc"><div class="eico"><svg class="ic"><use href="#i-passport"/></svg></div><span>Licencia vigente</span></div><div class="doc"><div class="eico"><svg class="ic"><use href="#i-passport"/></svg></div><span>Pasaporte con sello</span></div><div class="doc"><div class="eico"><svg class="ic"><use href="#i-file"/></svg></div><span>Marchamo al día</span></div><div class="doc"><div class="eico"><svg class="ic"><use href="#i-clip"/></svg></div><span>Revisión técnica (RTV)</span></div><div class="doc"><div class="eico"><svg class="ic"><use href="#i-triangle"/></svg></div><span>Triángulos y chaleco</span></div><div class="doc"><div class="eico"><svg class="ic"><use href="#i-fire"/></svg></div><span>Extintor</span></div></div>
+
+   <div class="h4"><svg class="ic"><use href="#i-passport"/></svg>Licencia extranjera</div>
+   <div class="tl" role="img" aria-label="Línea de tiempo: desde la entrada al país hasta la fecha del sello, máximo 180 días">
+    <div class="tl-p"><div class="eico"><svg class="ic"><use href="#i-plane"/></svg></div><b>Entrada al país</b><small>Migración sella el pasaporte</small></div>
+    <div class="tl-a"><span>Hasta 180 días</span></div>
+    <div class="tl-p"><div class="eico end"><svg class="ic"><use href="#i-passport"/></svg></div><b>Fecha del sello</b><small>Último día para manejar</small></div>
    </div>
-   <div class="tri" style="margin-top:10px">
+   <p class="note">Puede manejar con su licencia vigente durante la estadía que le dio Migración.</p>
+
+   <div class="h4"><svg class="ic"><use href="#i-coin"/></svg>Peajes</div>
+   <div class="pay">
+    <div class="ecard"><div class="eico"><span style="font-size:22px;font-weight:800">₡</span></div><div class="enum sm">Efectivo</div><div class="elbl">en colones</div></div>
+    <div class="ecard eb"><div class="eico"><svg class="ic"><use href="#i-flash"/></svg></div><div class="enum sm">Quick Pass</div><div class="elbl">pago electrónico</div></div>
+   </div>
+   <p class="note">Algunas casetillas de la Ruta 27 aceptan dólares y dan el vuelto en colones.</p>
+
+   <div class="tri" style="margin-top:14px">
     <div class="tri-t">Restricción vehicular en San José</div>
-    <p class="tri-note" style="margin:0 0 6px">Centro de San José, de lunes a viernes, de 6 a. m. a 7 p. m. Cada día no circulan las placas que terminan en:</p>
-    <div class="days"><div class="day"><b>Lun</b><span>1 · 2</span></div><div class="day"><b>Mar</b><span>3 · 4</span></div><div class="day"><b>Mié</b><span>5 · 6</span></div><div class="day"><b>Jue</b><span>7 · 8</span></div><div class="day"><b>Vie</b><span>9 · 0</span></div></div>
+    <p class="tri-note" style="margin:0 0 8px">Centro de San José · lunes a viernes · 6 a. m. a 7 p. m.</p>
+    <div class="plate-ex"><div class="plate">ESC 28<em>5</em></div><span>Ejemplo: la placa ESC285 termina en 5, así que no circula los miércoles.</span></div>
+    <div class="days"><div class="day"><b>Lun</b><span>1 · 2</span></div><div class="day"><b>Mar</b><span>3 · 4</span></div><div class="day on"><b>Mié</b><span>5 · 6</span></div><div class="day"><b>Jue</b><span>7 · 8</span></div><div class="day"><b>Vie</b><span>9 · 0</span></div></div>
     <p class="note">Se suspende en algunas vacaciones y feriados. ¿Dudas? Escríbanos por WhatsApp al <a href="https://wa.me/50687937272">+506 8793-7272</a>.</p>
    </div>
 
    <div class="h4"><svg class="ic"><use href="#i-alert"/></svg>Motivos de retiro de placas</div>
-   <div class="zone-col zc"><ul class="zlist">
-    <li><svg class="ic"><use href="#i-parking"/></svg>Estacionar en línea amarilla</li>
-    <li><svg class="ic"><use href="#i-passport"/></svg>Manejar sin licencia o con la licencia suspendida</li>
-    <li><svg class="ic"><use href="#i-passport"/></svg>Manejar con licencia extranjera después de la estadía permitida</li>
-    <li><svg class="ic"><use href="#i-flash"/></svg>Circular a más de 120 km/h</li>
-    <li><svg class="ic"><use href="#i-file"/></svg>Circular sin marchamo</li>
-    <li><svg class="ic"><use href="#i-moon"/></svg>Circular sin luces de noche</li>
-    <li><svg class="ic"><use href="#i-volume"/></svg>Exceso de ruido</li>
-   </ul></div>
+   <div class="plgrid">
+    <div class="plx" role="img" aria-label="Placa retirada"><div class="plate">ESC 285</div><svg class="ic"><use href="#i-x"/></svg></div>
+    <div class="plc"><svg class="ic"><use href="#i-parking"/></svg><span>Estacionar en línea amarilla</span></div><div class="plc"><svg class="ic"><use href="#i-passport"/></svg><span>Sin licencia o con licencia suspendida</span></div><div class="plc"><svg class="ic"><use href="#i-passport"/></svg><span>Licencia extranjera vencida la estadía</span></div><div class="plc"><svg class="ic"><use href="#i-flash"/></svg><span>Más de 120 km/h</span></div><div class="plc"><svg class="ic"><use href="#i-file"/></svg><span>Sin marchamo</span></div><div class="plc"><svg class="ic"><use href="#i-moon"/></svg><span>Sin luces de noche</span></div><div class="plc"><svg class="ic"><use href="#i-volume"/></svg><span>Exceso de ruido</span></div>
+   </div>
   </div>
 </section>
 
